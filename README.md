@@ -192,7 +192,4 @@ This project is open source and available under the MIT License.
 ## 📧 Support
 
 For questions or issues, please create an issue in the repository or contact the development team.
-
----
-
-**Built with ❤️ for intelligent load testing**
+@kshitizvardhan
